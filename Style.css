@@ -1,0 +1,92 @@
+:root {
+    --primary: #4f46e5;
+    --sidebar-bg: #0f172a;
+    --body-bg: #0b1120;
+    --card-bg: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --input-bg: #0f172a;
+}
+
+body {
+    background-color: var(--body-bg);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+.sidebar {
+    background: var(--sidebar-bg);
+    height: 100vh;
+    padding: 2rem 1.2rem;
+    position: fixed;
+    width: 260px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-link {
+    color: var(--text-muted);
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    display: block;
+    text-decoration: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.nav-link.active {
+    background: rgba(79, 70, 229, 0.1);
+    color: #818cf8;
+    font-weight: bold;
+}
+
+.main-wrapper { margin-left: 260px; padding: 2rem; }
+
+.card-custom {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 2rem;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.khs-table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+.khs-table th { 
+    color: var(--text-muted); 
+    border-bottom: 2px solid var(--primary); 
+    padding: 12px; 
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+.khs-table td { padding: 15px 12px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+.col-sks { background: rgba(0,0,0,0.2); text-align: center; }
+.col-bobot { font-weight: 800; text-align: center; }
+.text-success-bright { color: #22c55e; }
+
+.form-control, .form-select {
+    background-color: var(--input-bg);
+    border: 1px solid #334155;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.form-control:focus { background-color: var(--input-bg); color: white; border-color: var(--primary); box-shadow: none; }
+
+.btn-proses {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    width: 100%;
+    font-weight: 700;
+}
+
+@media print {
+    .sidebar, .no-print { display: none !important; }
+    .main-wrapper { margin-left: 0; padding: 0; }
+    .card-custom { border: none; background: white; color: black; }
+    .text-white, .text-muted { color: black !important; }
+}
